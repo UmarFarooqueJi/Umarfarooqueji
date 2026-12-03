@@ -140,10 +140,10 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 
 <br/>
 
-### ☁️ Cloud, Databases, Mobile & Agentic Frameworks
+### ☁️ AI, Cloud, Databases & Agentic Frameworks
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,supabase,postgres,mongodb,firebase,flutter,vscode&theme=dark" alt="Cloud and Databases" />
+    <img src="https://skillicons.dev/icons?i=pytorch,nextjs,react,aws,supabase,postgres,mongodb,firebase,flutter,vscode&theme=dark" alt="AI, Cloud and Frameworks" />
   </a>
 </div>
 
@@ -151,6 +151,9 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 
 <div align="center">
 
+[![LangChain](https://img.shields.io/badge/LangChain_%26_LangGraph-Agent_Orchestration-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
+[![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent_Systems-FF5A5F?style=for-the-badge)](https://www.crewai.com/)
+[![ChromaDB](https://img.shields.io/badge/ChromaDB-Grounded_RAG-FF9900?style=for-the-badge)](https://www.trychroma.com/)
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-Multimodal_AI-8E75C2?style=for-the-badge&logo=googlebard&logoColor=white)](https://ai.google.dev/)
 [![Adversarial AI](https://img.shields.io/badge/Adversarial_AI-Red_Teaming-crimson?style=for-the-badge&logo=target&logoColor=white)]()
 [![LLM Defense](https://img.shields.io/badge/LLM_Defense-Prompt_Injection-000000?style=for-the-badge&logo=shield&logoColor=00FF66)]()
@@ -174,8 +177,8 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 | :--- | :--- | :--- |
 | **📥 Telemetry Ingestion** | Intake of suspicious SMS payloads, DLT headers, call metadata & fraud screenshots | `Android Broadcast Receivers`, `Google ML Kit (C++)` |
 | **⚡ Heuristic Triage** | Punycode/IDN homograph detection, known scam signature hashing & Cloudflare DoH | `Dart/Flutter`, `Cloudflare DoH`, `Hash Indexes` |
-| **🧠 Threat & Policy Engine** | Social engineering pattern matching, urgency tone detection & policy-driven intent triage | `Heuristic Policy Engine`, `Multi-Tier Rule Matrix` |
-| **🔐 Hardware Vault & Alert** | Authenticated AES-256-GCM encrypted storage & plain-language safety countermeasures | `Android KeyStore`, `AES-256-GCM`, `Flutter UI` |
+| **🧠 Threat & Agentic RAG Engine** | Grounded RAG reasoning, multi-agent threat orchestration & policy-driven intent triage | `LangGraph`, `CrewAI`, `ChromaDB`, `Heuristic Rules` |
+| **🔐 Hardware Vault & Web Portal** | Authenticated AES-256-GCM encrypted storage & web verification dashboard | `Android KeyStore`, `AES-256-GCM`, `Next.js` |
 
 </div>
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="301" height="28" role="img" aria-label="PROMPT INJECTION: DEFENSIVE HARDENING">
+  <clipPath id="r"><rect width="301" height="28" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="138" height="28" fill="#1F242D"/>
+    <rect x="138" width="163" height="28" fill="#00FF66"/>
+  </g>
+  <text x="69" y="18" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7" text-anchor="middle">PROMPT INJECTION</text>
+  <text x="219.5" y="18" fill="#0D1117" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" text-anchor="middle">DEFENSIVE HARDENING</text>
+</svg>

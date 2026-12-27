@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="28" role="img" aria-label="GITHUB: UMARFAROOQUEJI">
+  <clipPath id="r"><rect width="192" height="28" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="66" height="28" fill="#1F242D"/>
+    <rect x="66" width="126" height="28" fill="#24292F"/>
+  </g>
+  <text x="33" y="18" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7" text-anchor="middle">GITHUB</text>
+  <text x="129" y="18" fill="#FFFFFF" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" text-anchor="middle">UMARFAROOQUEJI</text>
+</svg>

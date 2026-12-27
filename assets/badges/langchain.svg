@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="337" height="28" role="img" aria-label="LANGCHAIN &amp; LANGGRAPH: AGENT ORCHESTRATION">
+  <clipPath id="r"><rect width="337" height="28" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="174" height="28" fill="#1F242D"/>
+    <rect x="174" width="163" height="28" fill="#1C3C3C"/>
+  </g>
+  <text x="87" y="18" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7" text-anchor="middle">LANGCHAIN &amp; LANGGRAPH</text>
+  <text x="255.5" y="18" fill="#FFFFFF" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" text-anchor="middle">AGENT ORCHESTRATION</text>
+</svg>

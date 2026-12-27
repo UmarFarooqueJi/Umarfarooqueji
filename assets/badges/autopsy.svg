@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="221" height="28" role="img" aria-label="AUTOPSY: DIGITAL FORENSICS">
+  <clipPath id="r"><rect width="221" height="28" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="73" height="28" fill="#1F242D"/>
+    <rect x="73" width="148" height="28" fill="#4B0082"/>
+  </g>
+  <text x="36.5" y="18" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7" text-anchor="middle">AUTOPSY</text>
+  <text x="147" y="18" fill="#FFFFFF" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" text-anchor="middle">DIGITAL FORENSICS</text>
+</svg>

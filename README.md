@@ -2,17 +2,17 @@
 
 <!-- CINEMATIC CYBER PROFILE HERO BANNER -->
 <a href="https://github.com/UmarFarooqueJi">
-  <img src="assets/github_banner_final.gif" width="100%" alt="Umar Farooque — Cybersecurity Researcher & AI Threat Defense" style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 255, 102, 0.15);" />
+  <img src="assets/github_banner_final.gif" width="100%" alt="Umar Farooque — Cybersecurity Researcher & AI Threat Defense" />
 </a>
 
 <br/>
 
 <!-- ANIMATED NEON CYBER DIVIDER -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <br/>
 
-# <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="34px"> Umar Farooque
+# <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="34px" alt="Hi"> Umar Farooque
 ### 🤖 AI Security & LLM Threat Defense • 🛡️ Adversarial Red Teaming • ⚡ SafeSignal Author
 
 <br/>
@@ -25,20 +25,20 @@
 <br/>
 
 <!-- SYSTEM STATUS & TELEMETRY RADAR -->
-[![Primary Focus](https://img.shields.io/badge/PRIMARY_FOCUS-AI_%26_LLM_SECURITY-00e5ff?style=for-the-badge&logo=openai&logoColor=black)]()
-[![OWASP LLM](https://img.shields.io/badge/FRAMEWORK-OWASP_TOP_10_LLM-ff0055?style=for-the-badge&logo=owasp&logoColor=white)]()
-[![Red Team](https://img.shields.io/badge/RESEARCH-ADVERSARIAL_RED_TEAMING-00ff66?style=for-the-badge&logo=target&logoColor=black)]()
-[![Flagship](https://img.shields.io/badge/FLAGSHIP-SAFESIGNAL_ON--DEVICE_ML-ffaa00?style=for-the-badge&logo=android&logoColor=black)](https://github.com/UmarFarooqueJi/SafeSignal)
-[![Stack](https://img.shields.io/badge/CORE_STACK-PYTHON_%E2%80%A2_DART_%E2%80%A2_LINUX-9b59b6?style=for-the-badge&logo=python&logoColor=white)]()
-[![Location](https://img.shields.io/badge/LOCATION-INDIA-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)]()
-[![Profile Views](https://komarev.com/ghpvc/?username=Umarfarooqueji&label=PROFILE+VIEWS&color=00ff66&style=for-the-badge)]()
+<img src="assets/badges/focus.svg" alt="Primary Focus: AI & LLM Security" />
+<img src="assets/badges/owasp-llm.svg" alt="Framework: OWASP Top 10 LLM" />
+<img src="assets/badges/red-team.svg" alt="Research: Adversarial Red Teaming" />
+<a href="https://github.com/UmarFarooqueJi/SafeSignal"><img src="assets/badges/flagship.svg" alt="Flagship: SafeSignal On-Device ML" /></a>
+<img src="assets/badges/stack.svg" alt="Core Stack: Python, Dart, Linux" />
+<img src="assets/badges/location.svg" alt="Location: India" />
+<img src="https://komarev.com/ghpvc/?username=Umarfarooqueji&label=PROFILE+VIEWS&color=00ff66&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
 <br/>
 
 <!-- ANIMATED NEON DIVIDER -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ---
 
@@ -72,7 +72,9 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 
 <br/><br/>
 
-[![SafeSignal Repo](https://img.shields.io/badge/FLAGSHIP-SafeSignal_Engine-00FF66?style=for-the-badge&logo=github&logoColor=black)](https://github.com/UmarFarooqueJi/SafeSignal)
+<a href="https://github.com/UmarFarooqueJi/SafeSignal">
+  <img src="assets/badges/safesignal-engine.svg" alt="Flagship: SafeSignal Engine" />
+</a>
 
 </td>
 </tr>
@@ -95,10 +97,10 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 
 <br/>
 
-[![OWASP LLM Top 10](https://img.shields.io/badge/OWASP-LLM_Top_10_Research-black?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
-[![Adversarial AI Red Teaming](https://img.shields.io/badge/Adversarial_AI-Red_Teaming-crimson?style=for-the-badge&logo=target&logoColor=white)]()
-[![Prompt Injection Defense](https://img.shields.io/badge/Prompt_Injection-Defensive_Hardening-00FF66?style=for-the-badge&logo=shield&logoColor=black)]()
-[![Agentic AI Safety](https://img.shields.io/badge/Agentic_AI-Tool_Sandboxing-00e5ff?style=for-the-badge&logo=anthropic&logoColor=black)]()
+<a href="https://owasp.org/www-project-top-10-for-large-language-model-applications/"><img src="assets/badges/owasp-research.svg" alt="OWASP LLM Top 10 Research" /></a>
+<img src="assets/badges/adversarial-ai.svg" alt="Adversarial AI Red Teaming" />
+<img src="assets/badges/prompt-injection.svg" alt="Prompt Injection Defensive Hardening" />
+<img src="assets/badges/agentic-ai.svg" alt="Agentic AI Tool Sandboxing" />
 
 </div>
 
@@ -126,15 +128,15 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 
 <div align="center">
 
-[![Burp Suite](https://img.shields.io/badge/Burp_Suite_Pro-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/burp)
-[![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org/)
-[![Nmap](https://img.shields.io/badge/Nmap-00599C?style=for-the-badge&logo=nmap&logoColor=white)](https://nmap.org/)
-[![OWASP Top 10](https://img.shields.io/badge/OWASP-Top_10_AppSec-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
-[![Metasploit](https://img.shields.io/badge/Metasploit-Framework-111111?style=for-the-badge&logo=metasploit&logoColor=white)](https://metasploit.com/)
-[![MobSF](https://img.shields.io/badge/MobSF-Mobile_Security-00A98F?style=for-the-badge)](https://mobsf.github.io/)
-[![Apktool](https://img.shields.io/badge/Apktool-Reverse_Eng-222222?style=for-the-badge)](https://apktool.org/)
-[![Autopsy](https://img.shields.io/badge/Autopsy-Digital_Forensics-4B0082?style=for-the-badge)](https://www.autopsy.com/)
-[![Sqlmap](https://img.shields.io/badge/Sqlmap-Automated_SQLi-E34F26?style=for-the-badge)](https://sqlmap.org/)
+<a href="https://portswigger.net/burp"><img src="assets/badges/burpsuite.svg" alt="Burp Suite Pro" /></a>
+<a href="https://www.wireshark.org/"><img src="assets/badges/wireshark.svg" alt="Wireshark" /></a>
+<a href="https://nmap.org/"><img src="assets/badges/nmap.svg" alt="Nmap" /></a>
+<a href="https://owasp.org/"><img src="assets/badges/owasp-appsec.svg" alt="OWASP Top 10 AppSec" /></a>
+<a href="https://metasploit.com/"><img src="assets/badges/metasploit.svg" alt="Metasploit Framework" /></a>
+<a href="https://mobsf.github.io/"><img src="assets/badges/mobsf.svg" alt="MobSF Mobile Security" /></a>
+<a href="https://apktool.org/"><img src="assets/badges/apktool.svg" alt="Apktool Reverse Engineering" /></a>
+<a href="https://www.autopsy.com/"><img src="assets/badges/autopsy.svg" alt="Autopsy Digital Forensics" /></a>
+<a href="https://sqlmap.org/"><img src="assets/badges/sqlmap.svg" alt="Sqlmap Automated SQLi" /></a>
 
 </div>
 
@@ -151,13 +153,13 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 
 <div align="center">
 
-[![LangChain](https://img.shields.io/badge/LangChain_%26_LangGraph-Agent_Orchestration-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
-[![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent_Systems-FF5A5F?style=for-the-badge)](https://www.crewai.com/)
-[![ChromaDB](https://img.shields.io/badge/ChromaDB-Grounded_RAG-FF9900?style=for-the-badge)](https://www.trychroma.com/)
-[![Google Gemini](https://img.shields.io/badge/Google_Gemini-Multimodal_AI-8E75C2?style=for-the-badge&logo=googlebard&logoColor=white)](https://ai.google.dev/)
-[![Adversarial AI](https://img.shields.io/badge/Adversarial_AI-Red_Teaming-crimson?style=for-the-badge&logo=target&logoColor=white)]()
-[![LLM Defense](https://img.shields.io/badge/LLM_Defense-Prompt_Injection-000000?style=for-the-badge&logo=shield&logoColor=00FF66)]()
-[![Antigravity IDE](https://img.shields.io/badge/Antigravity-Agentic_IDE-6C5CE7?style=for-the-badge&logo=visualstudiocode&logoColor=white)]()
+<a href="https://www.langchain.com/"><img src="assets/badges/langchain.svg" alt="LangChain & LangGraph" /></a>
+<a href="https://www.crewai.com/"><img src="assets/badges/crewai.svg" alt="CrewAI" /></a>
+<a href="https://www.trychroma.com/"><img src="assets/badges/chromadb.svg" alt="ChromaDB" /></a>
+<a href="https://ai.google.dev/"><img src="assets/badges/gemini.svg" alt="Google Gemini" /></a>
+<img src="assets/badges/adversarial-ai.svg" alt="Adversarial AI Red Teaming" />
+<img src="assets/badges/llm-defense.svg" alt="LLM Defense Prompt Injection" />
+<img src="assets/badges/antigravity.svg" alt="Antigravity Agentic IDE" />
 
 </div>
 
@@ -168,7 +170,7 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 <div align="center">
 
 <a href="https://github.com/UmarFarooqueJi/SafeSignal">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=UmarFarooqueJi&repo=SafeSignal&theme=tokyonight&bg_color=0D1117&title_color=00FF66&icon_color=00FF66&text_color=c9d1d9&border_color=00FF66" width="460px" alt="SafeSignal Repo Card" />
+  <img src="assets/stats/safesignal-card.svg" width="460px" alt="SafeSignal Repo Card" />
 </a>
 
 <br/><br/>
@@ -193,20 +195,20 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 <td width="50%" valign="top" align="center">
 
 <a href="https://github.com/UmarFarooqueJi">
-  <img src="https://github-readme-stats.vercel.app/api?username=UmarFarooqueJi&show_icons=true&theme=tokyonight&hide_border=false&bg_color=0D1117&title_color=00FF66&icon_color=00FF66&text_color=c9d1d9&border_color=1F242C&include_all_commits=true&count_private=true" width="100%" alt="Umar Farooque GitHub Stats" />
+  <img src="assets/stats/github-stats.svg" width="100%" alt="Umar Farooque GitHub Stats" />
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/UmarFarooqueJi">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UmarFarooqueJi&theme=tokyonight&hide_border=false&background=0D1117&ring=00FF66&fire=00FF66&currStreakLabel=00FF66&border=1F242C" width="100%" alt="Umar Farooque Streak" />
+  <img src="assets/stats/streak-stats.svg" width="100%" alt="Umar Farooque Streak" />
 </a>
 
 </td>
 <td width="50%" valign="top" align="center">
 
 <a href="https://github.com/UmarFarooqueJi">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmarFarooqueJi&layout=compact&theme=tokyonight&hide_border=false&bg_color=0D1117&title_color=00FF66&text_color=c9d1d9&border_color=1F242C&include_all_commits=true&count_private=true" width="100%" alt="Top Languages" />
+  <img src="assets/stats/top-langs.svg" width="100%" alt="Top Languages" />
 </a>
 
 <br/><br/>
@@ -243,14 +245,14 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 <div align="center">
 
 <!-- ANIMATED NEON DIVIDER -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <br/><br/>
 
-[![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Umar_Farooque-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/umar-farooque-cyber)
-[![GitHub](https://img.shields.io/badge/GitHub-UmarFarooqueJi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UmarFarooqueJi)
-[![Email](https://img.shields.io/badge/Email-umarfarooqueji@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umarfarooqueji@gmail.com)
-[![SafeSignal Security](https://img.shields.io/badge/SafeSignal-Security_Research-00FF66?style=for-the-badge&logo=shield&logoColor=black)](https://github.com/UmarFarooqueJi/SafeSignal)
+<a href="https://linkedin.com/in/umar-farooque-cyber"><img src="assets/badges/linkedin.svg" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/UmarFarooqueJi"><img src="assets/badges/github.svg" alt="GitHub UmarFarooqueJi" /></a>
+<a href="mailto:umarfarooqueji@gmail.com"><img src="assets/badges/email.svg" alt="Email Umar Farooque" /></a>
+<a href="https://github.com/UmarFarooqueJi/SafeSignal"><img src="assets/badges/safesignal-research.svg" alt="SafeSignal Security Research" /></a>
 
 <br/><br/>
 
@@ -259,6 +261,6 @@ TOOLCHAIN  = Python • PyTorch • LangChain • Linux/Bash • Dart/Flutter �
 ```
 
 <!-- ANIMATED FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00ff66&height=100&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00ff66&height=100&section=footer&animation=twinkling" width="100%" alt="" />
 
 </div>

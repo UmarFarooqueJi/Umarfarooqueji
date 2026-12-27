@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="142" viewBox="0 0 460 142" role="img" aria-label="SafeSignal Repository Card">
+  <rect x="0.5" y="0.5" width="459" height="141" rx="8" fill="#0D1117" stroke="#00FF66"/>
+  <text x="22" y="34" fill="#00FF66" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="16" font-weight="700">UmarFarooqueJi / SafeSignal</text>
+  <rect x="372" y="18" width="66" height="20" rx="10" fill="#0B2E1B" stroke="#00FF66" stroke-width="0.8"/>
+  <text x="405" y="32" fill="#00FF66" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="10.5" font-weight="700" text-anchor="middle">FLAGSHIP</text>
+  <text x="22" y="64" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5">100% on-device, air-gapped cyber defense &amp; scam detection</text>
+  <text x="22" y="84" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5">suite for Android. Real-time phishing radar, biometric…</text>
+  <circle cx="28" cy="116" r="5.5" fill="#00B4AB"/>
+  <text x="40" y="120" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12" font-weight="600">Dart</text>
+  <text x="135" y="120" fill="#8B949E" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">★ 11</text>
+  <text x="200" y="120" fill="#8B949E" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12">⑂ 1</text>
+</svg>

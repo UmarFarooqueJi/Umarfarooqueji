@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183" height="28" role="img" aria-label="METASPLOIT: FRAMEWORK">
+  <clipPath id="r"><rect width="183" height="28" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="94" height="28" fill="#1F242D"/>
+    <rect x="94" width="89" height="28" fill="#1F242D"/>
+  </g>
+  <text x="47" y="18" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7" text-anchor="middle">METASPLOIT</text>
+  <text x="138.5" y="18" fill="#FFFFFF" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" text-anchor="middle">FRAMEWORK</text>
+</svg>

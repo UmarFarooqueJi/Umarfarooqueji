@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="28" role="img" aria-label="PRIMARY FOCUS: AI &amp; LLM SECURITY">
+  <clipPath id="r"><rect width="264" height="28" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="116" height="28" fill="#1F242D"/>
+    <rect x="116" width="148" height="28" fill="#00E5FF"/>
+  </g>
+  <text x="58" y="18" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7" text-anchor="middle">PRIMARY FOCUS</text>
+  <text x="190" y="18" fill="#0D1117" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" text-anchor="middle">AI &amp; LLM SECURITY</text>
+</svg>

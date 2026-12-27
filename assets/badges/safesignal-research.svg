@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="242" height="28" role="img" aria-label="SAFESIGNAL: SECURITY RESEARCH">
+  <clipPath id="r"><rect width="242" height="28" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="94" height="28" fill="#1F242D"/>
+    <rect x="94" width="148" height="28" fill="#00FF66"/>
+  </g>
+  <text x="47" y="18" fill="#E6EDF3" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.7" text-anchor="middle">SAFESIGNAL</text>
+  <text x="168" y="18" fill="#0D1117" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" text-anchor="middle">SECURITY RESEARCH</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Umar Farooque GitHub Stats">
+  <rect x="0.5" y="0.5" width="494" height="194" rx="8" fill="#0D1117" stroke="#1F242C"/>
+  <text x="25" y="34" fill="#00FF66" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="18" font-weight="700">Umar Farooque's GitHub Stats</text>
+  <line x1="25" y1="48" x2="470" y2="48" stroke="#1F242C"/>
+  <g font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="14" font-weight="600">
+    <text x="25" y="76" fill="#C9D1D9">Total Stars Earned</text>
+    <text x="315" y="76" fill="#00FF66" font-weight="700">18</text>
+    <text x="25" y="102" fill="#C9D1D9">Total Commits (1Y)</text>
+    <text x="315" y="102" fill="#00FF66" font-weight="700">803</text>
+    <text x="25" y="128" fill="#C9D1D9">Total PRs</text>
+    <text x="315" y="128" fill="#00FF66" font-weight="700">0</text>
+    <text x="25" y="154" fill="#C9D1D9">Total Issues</text>
+    <text x="315" y="154" fill="#00FF66" font-weight="700">0</text>
+    <text x="25" y="180" fill="#C9D1D9">Owned Repositories</text>
+    <text x="315" y="180" fill="#00FF66" font-weight="700">19</text>
+  </g>
+  <g transform="translate(415, 112)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1F242C" stroke-width="6"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#00FF66" stroke-width="6" stroke-dasharray="190 226" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="6" fill="#00FF66" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="22" font-weight="800" text-anchor="middle">A+</text>
+  </g>
+</svg>

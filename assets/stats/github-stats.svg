@@ -4,15 +4,15 @@
   <line x1="25" y1="48" x2="470" y2="48" stroke="#1F242C"/>
   <g font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="14" font-weight="600">
     <text x="25" y="76" fill="#C9D1D9">Total Stars Earned</text>
-    <text x="315" y="76" fill="#00FF66" font-weight="700">18</text>
+    <text x="315" y="76" fill="#00FF66" font-weight="700">12</text>
     <text x="25" y="102" fill="#C9D1D9">Total Commits (1Y)</text>
-    <text x="315" y="102" fill="#00FF66" font-weight="700">803</text>
+    <text x="315" y="102" fill="#00FF66" font-weight="700">805</text>
     <text x="25" y="128" fill="#C9D1D9">Total PRs</text>
     <text x="315" y="128" fill="#00FF66" font-weight="700">0</text>
     <text x="25" y="154" fill="#C9D1D9">Total Issues</text>
     <text x="315" y="154" fill="#00FF66" font-weight="700">0</text>
     <text x="25" y="180" fill="#C9D1D9">Owned Repositories</text>
-    <text x="315" y="180" fill="#00FF66" font-weight="700">19</text>
+    <text x="315" y="180" fill="#00FF66" font-weight="700">2</text>
   </g>
   <g transform="translate(415, 112)">
     <circle cx="0" cy="0" r="36" fill="none" stroke="#1F242C" stroke-width="6"/>

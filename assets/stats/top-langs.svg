@@ -4,35 +4,35 @@
   <clipPath id="barClip"><rect x="25" y="58" width="445" height="10" rx="5"/></clipPath>
   <g clip-path="url(#barClip)">
     <rect x="25" y="58" width="445" height="10" fill="#1F242C"/>
-    <rect x="25" y="58" width="218.05" height="10" fill="#00FF66"/>
-  <rect x="243.04812898977727" y="58" width="111.24" height="10" fill="#3178c6"/>
-  <rect x="354.29193186346475" y="58" width="41.12" height="10" fill="#00B4AB"/>
-  <rect x="395.4147601320401" y="58" width="27.93" height="10" fill="#3572A5"/>
-  <rect x="423.3433874253045" y="58" width="25.77" height="10" fill="#e34c26"/>
-  <rect x="449.1152943178904" y="58" width="20.88" height="10" fill="#f1e05a"/>
+    <rect x="25" y="58" width="417.56" height="10" fill="#00B4AB"/>
+  <rect x="442.55837735127403" y="58" width="24.48" height="10" fill="#A97BFF"/>
+  <rect x="467.0405271224938" y="58" width="1.98" height="10" fill="#f1e05a"/>
+  <rect x="469.02552663733087" y="58" width="0.71" height="10" fill="#3572A5"/>
+  <rect x="469.7402941500652" y="58" width="0.14" height="10" fill="#F05138"/>
+  <rect x="469.88198999716445" y="58" width="0.12" height="10" fill="#3178c6"/>
   </g>
   <g transform="translate(25, 96)">
-    <circle cx="6" cy="-4" r="5" fill="#00FF66"/>
-    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">Smali (49.0%)</text>
+    <circle cx="6" cy="-4" r="5" fill="#00B4AB"/>
+    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">Dart (93.8%)</text>
   </g>
   <g transform="translate(250, 96)">
-    <circle cx="6" cy="-4" r="5" fill="#3178c6"/>
-    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">TypeScript (25.0%)</text>
+    <circle cx="6" cy="-4" r="5" fill="#A97BFF"/>
+    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">Kotlin (5.5%)</text>
   </g>
   <g transform="translate(25, 124)">
-    <circle cx="6" cy="-4" r="5" fill="#00B4AB"/>
-    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">Dart (9.2%)</text>
+    <circle cx="6" cy="-4" r="5" fill="#f1e05a"/>
+    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">JavaScript (0.4%)</text>
   </g>
   <g transform="translate(250, 124)">
     <circle cx="6" cy="-4" r="5" fill="#3572A5"/>
-    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">Python (6.3%)</text>
+    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">Python (0.2%)</text>
   </g>
   <g transform="translate(25, 152)">
-    <circle cx="6" cy="-4" r="5" fill="#e34c26"/>
-    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">HTML (5.8%)</text>
+    <circle cx="6" cy="-4" r="5" fill="#F05138"/>
+    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">Swift (0.0%)</text>
   </g>
   <g transform="translate(250, 152)">
-    <circle cx="6" cy="-4" r="5" fill="#f1e05a"/>
-    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">JavaScript (4.7%)</text>
+    <circle cx="6" cy="-4" r="5" fill="#3178c6"/>
+    <text x="18" y="0" fill="#C9D1D9" font-family="Segoe UI,Ubuntu,Sans-Serif" font-size="12.5" font-weight="600">TypeScript (0.0%)</text>
   </g>
 </svg>
